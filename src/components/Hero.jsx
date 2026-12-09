@@ -1,5 +1,6 @@
 import React from "react";
 import Button from "../UI/Button";
+import Details from "./Details";
 
 export default function Hero() {
   return (
@@ -31,6 +32,7 @@ export default function Hero() {
           <div className="text-9xl  bg-green-400 px-3 mr-5">&rsaquo;</div>
         </div>
       </div>
+      <Details />
     </section>
   );
 }
