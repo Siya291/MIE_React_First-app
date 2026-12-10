@@ -24,7 +24,7 @@ export default function Details() {
         </div>
       </section>
 
-      <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+      <div className="flex flex-wrap justify-center items-center gap-4">
         <Cards
         image={
           "https://www.goeinswilliams.com/new/wp-content/uploads/2026/09/Entreprenuerial-Blog-1024x682.jpg"
