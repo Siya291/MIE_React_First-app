@@ -12,11 +12,11 @@ export default function HealthNavBar() {
               />
             </div>
             <div className="">
-              <ul className="text-bold rounded-full flex space-x-4 text-gray-600">
+              <ul className="text-bold rounded-full bg-white p-2 flex space-x-4 text-gray-600">
                 <li>Abuja, Nigeria ⌄</li>
               </ul>
             </div>
-            <div className="bell-icon">
+            <div className="bell-icon bg-white">
               <img
                 src="https://img.icons8.com/?size=100&id=eMfeVHKyTnkc&format=png&color=000000"
                 alt="Bell Icon"
