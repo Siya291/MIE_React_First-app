@@ -5,7 +5,7 @@ import HealthNavBar from "./HealthNavBar";
 export default function HealthBody() {
   return (
     <>
-      <section className="health-body bg-gray-100">
+      <section className="health-body bg-gray-100 p-2">
         <HealthNavBar />
         <HealthHero />
         <div className="container mx-auto">
